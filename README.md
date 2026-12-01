@@ -534,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/addyshine400/LeetCode----Solutions/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/addyshine400/LeetCode----Solutions/tree/master/1051-height-checker) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -590,4 +591,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/addyshine400/LeetCode----Solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/addyshine400/LeetCode----Solutions/tree/master/0101-symmetric-tree) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/addyshine400/LeetCode----Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
